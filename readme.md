@@ -15,9 +15,11 @@ As a trainig dataset was used classical approach with text8 data.
 ##### Example output
 
 Output for 5 training ephochs:
+
+
 Words most similar to 'one':
-  \- nine: 0.8463
-  \- best: 0.8233
-  \- chinese: 0.8212
-  \- eight: 0.8163
-  \- century: 0.7895
+  - nine: 0.8463
+  - best: 0.8233
+  - chinese: 0.8212
+  - eight: 0.8163
+  - century: 0.7895
